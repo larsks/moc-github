@@ -891,3 +891,9 @@ module "repo-tlshd-container-image" {
     require_linear_history = true
   }
 }
+
+module "repo-moc-workbench" {
+  source      = "./modules/common_repository"
+  name        = "moc-workbench"
+  description = "Meta-repository that sets up a consistent development environment"
+}
